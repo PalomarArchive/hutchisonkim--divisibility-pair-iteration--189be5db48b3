@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MRS13.delta_zero",
+    "MRS13.no_positive_periodic_orbit",
+    "MRS13.termination_or_divergence"
+  ],
+  "definition_names": [
+    "MRS13.pairs",
+    "MRS13.delta",
+    "MRS13.orbit",
+    "MRS13.NoPositiveCycle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

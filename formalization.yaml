@@ -1,0 +1,64 @@
+version: v0.4
+project:
+  name: Nonexistence of positive periodic orbits of a divisibility-counting function
+  description: For each natural number n, let δ(n) count ordered pairs of natural numbers a, b with 1 < a <
+    n, 1 < b < n and n dividing ab. For the iteration x₀ = n, xₖ₊₁ = δ(xₖ), we prove that δ(0) = 0, that xₖ
+    ≠ n whenever n > 0 and k > 0, and that every orbit either reaches zero or tends to infinity. In the latter
+    case, every natural-number lower bound holds at all sufficiently late steps. This answers the periodic-orbit
+    question (Question 2) of MathOverflow 357963 in the negative. It does not establish existence of a divergent
+    starting value or determine the least such value.
+  authors:
+  - Kim Hutchison
+  responsible_maintainers:
+  - Kim Hutchison
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  msc2020: []
+sources:
+- title: No positive periodic orbit and the zero-or-divergence dichotomy for the divisibility-counting map
+  type: original-proof
+  relationship: other
+  note: To the author's knowledge, this is the first public presentation of the stated result. No claim of
+    worldwide priority is made.
+- title: Iteration of a primeness-measuring function
+  authors:
+  - Z. A. K.
+  type: web discussion
+  location: https://mathoverflow.net/questions/357963/iteration-of-a-primeness-measuring-function
+  relationship: background
+  note: Posted 19 April 2020, edited 20 April 2020. Z. A. K. posed the problem and recorded prior congruence
+    and decreasing-value observations. Question 2 is answered; Question 1 is not claimed.
+  license: CC-BY-SA-4.0
+- title: Classical gcd-sum and Euler totient identities
+  type: folklore
+  relationship: background
+  note: The gcd-sum identity and multiplicative arithmetic function used here are developed in Solution.lean
+    (gcd_sum_divisors, delta_gcdAF, gcdAF_mul).
+status:
+  scope: Three theorems and four concrete definitions are selected in comparator.json. The result does not
+    establish the existence or least value of a divergent start. The local audit of the unchanged Solution
+    declarations and proof terms found no axioms outside propext, Quot.sound and Classical.choice.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - ChatGPT GPT-6.2
+    tool_setup: ChatGPT was used to develop mathematical arguments, generate and revise Lean proof code, review
+      statements and proofs, and prepare verification materials and documentation.
+  notes: Kim Hutchison selected the research problem and scope, directed mathematical development and formalization,
+    and supervised qualification.
+review:
+  status: agent-reviewed
+  notes: AI-assisted statement and proof review; local Lean compilation and transitive axiom audit of all 65
+    named Solution declarations. Documentation was revised after the run without changing declarations or proof
+    terms. The exact publication revision awaits official mechanical verification. No independent human review
+    or registry acceptance is claimed.
+fidelity:
+  divergences: At n = 0 the same finite-set definition is used. The result answers Question 2 and proves a
+    zero-or-tail-divergence dichotomy; it does not answer Question 1.
+acknowledgements: Z. A. K. for the motivating problem and prior observations; Lean and Mathlib contributors.

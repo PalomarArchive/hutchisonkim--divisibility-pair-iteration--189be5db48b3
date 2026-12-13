@@ -1,0 +1,117 @@
+{
+    "version": "1.2.0",
+    "packagesDir": ".lake/packages",
+    "name": "MRS13Orbit",
+    "lakeDir": ".lake",
+    "fixedToolchain": false,
+    "packages": [
+        {
+            "name": "mathlib",
+            "url": "https://github.com/leanprover-community/mathlib4.git",
+            "type": "git",
+            "rev": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+            "inputRev": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+            "scope": "",
+            "subDir": null,
+            "inherited": false,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.lean"
+        },
+        {
+            "name": "plausible",
+            "url": "https://github.com/leanprover-community/plausible",
+            "type": "git",
+            "rev": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912",
+            "inputRev": "main",
+            "scope": "leanprover-community",
+            "subDir": null,
+            "inherited": true,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.toml"
+        },
+        {
+            "name": "LeanSearchClient",
+            "url": "https://github.com/leanprover-community/LeanSearchClient",
+            "type": "git",
+            "rev": "95e037bfdc31d3916ac615446847fb01960e2719",
+            "inputRev": "main",
+            "scope": "leanprover-community",
+            "subDir": null,
+            "inherited": true,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.toml"
+        },
+        {
+            "name": "importGraph",
+            "url": "https://github.com/leanprover-community/import-graph",
+            "type": "git",
+            "rev": "10930f8138f0462dbd744a91fc03a16fae0e046f",
+            "inputRev": "main",
+            "scope": "leanprover-community",
+            "subDir": null,
+            "inherited": true,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.toml"
+        },
+        {
+            "name": "proofwidgets",
+            "url": "https://github.com/leanprover-community/ProofWidgets4",
+            "type": "git",
+            "rev": "4c70ac059693669e5756e32a7a94b57ee1e99dc5",
+            "inputRev": "main",
+            "scope": "leanprover-community",
+            "subDir": null,
+            "inherited": true,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.lean"
+        },
+        {
+            "name": "aesop",
+            "url": "https://github.com/leanprover-community/aesop",
+            "type": "git",
+            "rev": "75d936c7af167cc93fac0d31237682fc2204591d",
+            "inputRev": "master",
+            "scope": "leanprover-community",
+            "subDir": null,
+            "inherited": true,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.toml"
+        },
+        {
+            "name": "Qq",
+            "url": "https://github.com/leanprover-community/quote4",
+            "type": "git",
+            "rev": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334",
+            "inputRev": "master",
+            "scope": "leanprover-community",
+            "subDir": null,
+            "inherited": true,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.toml"
+        },
+        {
+            "name": "batteries",
+            "url": "https://github.com/leanprover-community/batteries",
+            "type": "git",
+            "rev": "ed9b316aabe389fec1ef43c3326ab48c7e59be42",
+            "inputRev": "main",
+            "scope": "leanprover-community",
+            "subDir": null,
+            "inherited": true,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.toml"
+        },
+        {
+            "name": "Cli",
+            "url": "https://github.com/leanprover/lean4-cli",
+            "type": "git",
+            "rev": "2842b9871b04862f944c032e34052cb9448ccb71",
+            "inputRev": "v4.35.0-rc2",
+            "scope": "leanprover",
+            "subDir": null,
+            "inherited": true,
+            "manifestFile": "lake-manifest.json",
+            "configFile": "lakefile.toml"
+        }
+    ]
+}

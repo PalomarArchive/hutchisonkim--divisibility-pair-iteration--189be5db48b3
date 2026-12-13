@@ -1,0 +1,8 @@
+Project: Nonexistence of positive periodic orbits of a divisibility-counting function
+Author and responsible maintainer: Kim Hutchison.
+
+ChatGPT (GPT-6.2) was used for mathematical argument development, Lean code generation and revision, statement and proof review, and preparation of verification materials and documentation.
+
+Mathematical source: Z. A. K., “Iteration of a primeness-measuring function,” MathOverflow question 357963, 19 April 2020 (edited 20 April 2020), https://mathoverflow.net/questions/357963/iteration-of-a-primeness-measuring-function. The post is credited for the problem and earlier observations (CC BY-SA 4.0); its terms are unaffected by this repository's licence.
+
+The submission configuration follows the public conventions documented by the PalomarTemplate project (https://github.com/PalomarRegistry/PalomarTemplate, Apache-2.0). The Lake project file and dependency manifest were prepared from package identities, revision pins and project configuration requirements. The exact dependency revisions are recorded in lake-manifest.json. Lean (https://github.com/leanprover/lean4), Mathlib (https://github.com/leanprover-community/mathlib4) and the referenced dependencies remain subject to their upstream licences.
